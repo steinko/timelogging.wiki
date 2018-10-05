@@ -21,3 +21,10 @@ Display Timers
 
 The partistion of code into classes and assiations looks like this.
 ![classes and assosiations](https://github.com/steinko/timelogging/blob/master/Application.PNG)
+TimersDashboard: Parent conatiner
+EditableTimerslist: Displaysd a list of timer coontainers
+Timer: Display a given timer
+TimerForm : Displays a given timer´s edit form
+ToggeavleTimerForm:Displayes a form to create a new timer
+TimerForm: Displayes a new timer's create form
+
