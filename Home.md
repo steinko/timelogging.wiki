@@ -3,30 +3,30 @@ This is application that manage timers.
 
 # Timers can: <br />
 `--transform into edit form`<br />
-`--delete`
-`--start`
-`--stop`
-`--be dislayed in a list.`
-`--be persisted`
-`--be added to the list`
+`--delete`<br />
+`--start`<br />
+`--stop`<br />
+`--be dislayed in a list.`<br />
+`--be persisted`<br />
+`--be added to the list`<br />
+<br />
+# The user storis are:<br />
+`View Timer Form`<br />
+`Update Timer Form`<br />
+`Cancel Timer Form`<br />
+`Start Timer`<br />
+`Stop Timer`<br />
+`Display Timer`<br />
+`Create Timer`<br />
+`Display Timers`<br />
 
-# The user storis are:
-`View Timer Form`
-`Update Timer Form`
-`Cancel Timer Form`
-`Start Timer`
-`Stop Timer`
-`Display Timer`
-`Create Timer`
-`Display Timers`
-
-# Classes
-The partision of code into classes and assosiations looks like this.
+# Classes<br />
+The partision of code into classes and assosiations looks like this.<br />
 ![classes and assosiations](https://github.com/steinko/timelogging/blob/master/Application.PNG)
-`TimersDashboard: Parent conatiner`
-`EditableTimerslist: Displayd a list of timer containers`
-`Timer: Display a given timer`
-`TimerForm : Displays a given timer´s edit form`
-`ToggeavleTimerForm:Displayes a form to create a new timer`
-`TimerForm: Displayes a new timer's create form`
+`TimersDashboard: Parent conatiner`<br />
+`EditableTimerslist: Displayd a list of timer containers`<br />
+`Timer: Display a given timer`<br />
+`TimerForm : Displays a given timer´s edit form`<br />
+`ToggeavleTimerForm:Displayes a form to create a new timer`<br />
+`TimerForm: Displayes a new timer's create form`<br />
 
