@@ -1,8 +1,8 @@
 Welcome to the timelogging wiki!
 This is application that manage timers.
 
-# Timers can: -
-`--transform into edit form`
+# Timers can: <br />
+`--transform into edit form`<br />
 `--delete`
 `--start`
 `--stop`
