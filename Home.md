@@ -1,7 +1,7 @@
-Welcome to the timelogging wiki!
+# Welcome to the timelogging wiki!
 This is application that manage timers.
 
-# Timers can: <br />
+## # Timers can: <br />
 `--transform into edit form`<br />
 `--delete`<br />
 `--start`<br />
@@ -10,7 +10,7 @@ This is application that manage timers.
 `--be persisted`<br />
 `--be added to the list`<br />
 <br />
-# The user storis are:<br />
+## # The user storis are:<br />
 `View Timer Form`<br />
 `Update Timer Form`<br />
 `Cancel Timer Form`<br />
@@ -20,9 +20,9 @@ This is application that manage timers.
 `Create Timer`<br />
 `Display Timers`<br />
 
-# Classes<br />
+## # Classes<br />
 The partision of code into classes and assosiations looks like this.<br />
-![classes and assosiations](https://github.com/steinko/timelogging/blob/master/Application.PNG)
+![classes and assosiations](https://github.com/steinko/timelogging/blob/master/Application.PNG) <br />
 `TimersDashboard: Parent conatiner`<br />
 `EditableTimerslist: Displayd a list of timer containers`<br />
 `Timer: Display a given timer`<br />
