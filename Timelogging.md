@@ -33,8 +33,8 @@ As a User I want that when I activates an update command and enter time logging 
 ##  Classes<br />
 The partision of code into classes and assosiations looks like this.<br />
 ![classes and assosiations](https://github.com/steinko/timelogging/blob/master/Application.PNG) <br />
-`TimersDashboard: Parent conatiner`<br />
-`EditableTimerslist: Displayd a list of timer containers`<br />
+`TimersDashboard: Parent container`<br />
+`EditableTimerslist: Display a list of timer containers`<br />
 `Timer: Display a given timer`<br />
 `TimerForm : Displays a given timer´s edit form`<br />
 `ToggeavleTimerForm:Displayes a form to create a new timer`<br />
