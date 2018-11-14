@@ -12,15 +12,15 @@ This is application that manage timers.
 <br />
 ##  The user storis are:<br />
 
-`As a User I want the TimeLogging web page to be loaded in 3 sek from I enter the URL in Web browser until the page is ready for use in the Web Browser so that no one leaves without seeing the content <br />
+As a User I want the TimeLogging web page to be loaded in 3 sek from I enter the URL in Web browser until the page is ready for use in the Web Browser so that no one leaves without seeing the content <br />
 
-`As a User I  want that it should take less than 3 sec from I activate  the create common until the create timer is displayed in the browser so that <br />
+As a User I  want that it should take less than 3 sec from I activate  the create common until the create timer is displayed in the browser so that <br />
  
-`As a User I want the Timers stored in the system be displayed in  the web browser after the TimedLoggings URL is entered in the web browser <br />
+As a User I want the Timers stored in the system be displayed in  the web browser after the TimedLoggings URL is entered in the web browser <br />
 
-`As a User I want  that when I activates a create command and enter timer details a timer should be created and stored in the system so that <br />
+As a User I want  that when I activates a create command and enter timer details a timer should be created and stored in the system so that <br />
 
-.As a User I want that when I activates an update command and enter time logging details will the timer details be updated and the updated information is stored in the system <br />
+As a User I want that when I activates an update command and enter time logging details will the timer details be updated and the updated information is stored in the system <br />
 
 
 `Cancel Timer Form`<br />
