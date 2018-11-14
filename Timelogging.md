@@ -10,7 +10,7 @@ This is application that manage timers.
 `--be persisted`<br />
 `--be added to the list`<br />
 <br />
-##  The user storis are:<br />
+##  The user stories are:<br />
 
 As a User I want the TimeLogging web page to be loaded in 3 sek from I enter the URL in Web browser until the page is ready for use in the Web Browser so that no one leaves without seeing the content <br />
 
